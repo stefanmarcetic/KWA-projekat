@@ -1,0 +1,15 @@
+<mat-card class="projekti-card">
+  <mat-card-header>
+    <mat-card-title>Lista Projekata</mat-card-title>
+  </mat-card-header>
+  
+  <mat-nav-list> 
+    @for(p of projekti(); track p.id){
+      <a mat-list-item [routerLink]="['/detalji', p.id]">
+        <span matListItemTitle>{{p.naziv}}</span>
+        <span matListItemLine>Klikni za detalje o projektu</span>
+      </a>
+      <mat-divider></mat-divider>
+    }
+  </mat-nav-list>
+</mat-card>

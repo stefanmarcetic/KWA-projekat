@@ -1,0 +1,20 @@
+.detalji-card {
+  margin: 20px;
+  padding: 10px;
+}
+
+.naslov-zadatka {
+  margin-top: 30px;
+  margin-left: 20px;
+  color: #3f51b5;
+}
+
+.container {
+  display: flex;
+  flex-direction: column; /* Ređa elemente jedan ispod drugog */
+  align-items: center;    /* Centriranje po horizontalnoj osi */
+  justify-content: center; /* Centriranje po vertikalnoj osi (opciono) */
+  gap: 20px;               /* Razmak između elemenata */
+  padding: 20px;
+  width: 100%;
+}

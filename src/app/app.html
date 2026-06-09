@@ -1,0 +1,11 @@
+<nav>
+   @if(loginService.trenutniKorisnik() && router.url !== '/projekti'){
+      <a routerLink="/projekti">Lista Projekata</a>
+   }
+
+   @if(loginService.trenutniKorisnik()){
+      <button (click)="odjaviSe()">Odjavi se</button>
+   }
+</nav>
+
+<router-outlet></router-outlet>

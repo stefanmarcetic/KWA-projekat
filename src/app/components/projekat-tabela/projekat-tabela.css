@@ -1,0 +1,9 @@
+.projekti-card {
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.mat-mdc-list-item-line {
+  font-size: 0.85rem;      /* Smanjuje veličinu slova */
+  color: rgba(0, 0, 0, 0.54); /* tekst je svetliji */
+}

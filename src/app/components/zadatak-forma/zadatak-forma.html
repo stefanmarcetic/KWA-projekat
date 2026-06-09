@@ -1,0 +1,26 @@
+<form [formGroup]="forma" (ngSubmit)="onZapisi()">
+    <div>
+        <label>Opis</label>
+        <input type="text" formControlName="opis">
+    </div>
+
+    <div>
+        <label>Status</label>
+        <select formControlName="status">
+            <option value="1">Novo</option>
+            <option value="2">U toku</option>
+            <option value="3">Zavrseno</option>
+        </select>
+    </div>
+
+    <div>
+        <label>Prioritet</label>
+        <select formControlName="prioritet">
+            <option value="1">Nizak</option>
+            <option value="2">Srednji</option>
+            <option value="3">Visok</option>
+        </select>
+    </div>
+
+    <button type="submit">Zapisi</button>
+</form>

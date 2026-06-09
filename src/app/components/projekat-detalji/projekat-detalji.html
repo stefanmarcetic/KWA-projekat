@@ -1,0 +1,19 @@
+<div class="container">
+  @if (projekat(); as p) {
+    <mat-card class="detalji-card">
+      <mat-card-header>
+        <mat-card-title>{{p.naziv}}</mat-card-title>
+      </mat-card-header>
+      
+      <mat-card-content>
+        <p><strong>Opis:</strong> {{p.opis}}</p>
+        <p><strong>Rok realizacije:</strong> {{p.rokRealizacije}}</p>
+      </mat-card-content>
+    </mat-card>
+
+    <h3 class="naslov-zadatka">Zadaci na projektu</h3>
+    <app-zadatak-tabela [projekatId]="p.id"></app-zadatak-tabela>
+  } @else {
+    <p>Učitavanje detalja projekta...</p>
+  }
+</div>
